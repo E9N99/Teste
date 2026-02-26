@@ -1,0 +1,34 @@
+services:
+  - type: worker
+    name: tepthon-userbot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: API_ID
+        sync: true
+      
+      - key: API_HASH
+        sync: true
+      
+      - key: BOT_TOKEN
+        sync: true
+      
+      - key: WHISPER_BOT_TOKEN
+        sync: true
+      
+      - key: GROQ_API_KEY
+        sync: true
+      
+      - key: The_OwnDev_Can_Run_Only
+        value: "TEPTHONCONTROL"
+        sync: true
+      
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      
+      - key: MONGODB_URI
+        sync: true
+      
+      - key: ENCRYPTION_KEY
+        sync: true

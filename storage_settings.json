@@ -1,0 +1,92 @@
+{
+  "6954302967": {
+    "enabled": true,
+    "public_group_id": 3652226783,
+    "private_group_id": 3554130688,
+    "public_access_hash": -1858109518130354674,
+    "private_access_hash": -6047253551484266936
+  },
+  "6212447544": {
+    "enabled": true,
+    "public_group_id": 3343309002,
+    "private_group_id": 3624687402,
+    "public_access_hash": 91381090234399723,
+    "private_access_hash": -385225142643947023
+  },
+  "7962938040": {
+    "enabled": true,
+    "public_group_id": null,
+    "private_group_id": null
+  },
+  "8093241073": {
+    "enabled": true,
+    "public_group_id": 3368907768,
+    "private_group_id": 3375147706,
+    "public_access_hash": 4611601485885411580,
+    "private_access_hash": 7983055024647517047
+  },
+  "1645174626": {
+    "enabled": true,
+    "public_group_id": 3264705685,
+    "private_group_id": 3357690986,
+    "public_access_hash": -433918842666191486,
+    "private_access_hash": -4533055190196602146
+  },
+  "8322444172": {
+    "enabled": true,
+    "public_group_id": 3527046811,
+    "private_group_id": 3559212462,
+    "public_access_hash": 8052318924611881032,
+    "private_access_hash": -6415452108856272411
+  },
+  "8072908904": {
+    "enabled": true,
+    "public_group_id": 3409162014,
+    "private_group_id": 3245336513,
+    "public_access_hash": 1662784948785573674,
+    "private_access_hash": 1964919362019397105
+  },
+  "7061255843": {
+    "enabled": true,
+    "public_group_id": 3288319218,
+    "private_group_id": 3477879653,
+    "public_access_hash": -2155281748423295777,
+    "private_access_hash": -8799367082604235407
+  },
+  "7996283157": {
+    "enabled": true,
+    "public_group_id": 3461376777,
+    "private_group_id": 3328950794,
+    "public_access_hash": 1251119729679714831,
+    "private_access_hash": -5911878624945555009
+  },
+  "914241083": {
+    "enabled": true,
+    "public_group_id": 3299830612,
+    "private_group_id": 3307912327,
+    "public_access_hash": 8880537097448621035,
+    "private_access_hash": 5483912758869914390
+  },
+  "1488571813": {
+    "enabled": true,
+    "public_group_id": 3610469876,
+    "private_group_id": 3553740929,
+    "public_access_hash": -819416099780893095,
+    "private_access_hash": -8280025186306176328
+  },
+  "8586544688": {
+    "enabled": true,
+    "public_group_id": 3644369262,
+    "private_group_id": 3599571730,
+    "public_access_hash": -1491718177726042455,
+    "private_access_hash": -8142117476192117602
+  },
+  "6008248443": {
+    "enabled": true,
+    "public_group_id": 3427803571,
+    "private_group_id": 3290480972,
+    "public_access_hash": -2186379211119952652,
+    "private_access_hash": 8112855070272285738
+  },
+  "_schema_version": 2
+}
