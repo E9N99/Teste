@@ -2,7 +2,7 @@ from telethon import events, Button
 import os
 
 # التوكن المحدد من قبل المستخدم
-DEFAULT_INLINE_TOKEN = "8472892536:AAF2BOUZGSaGt9v3xrxRcnl7i2KuaRi4IsI"
+DEFAULT_INLINE_TOKEN = "8771627954:AAGIQwD2HQy7XgDj2QEQ1oA6nV2Ccg14Y7g"
 
 def init_experience(user_bot_instance):
     """
